@@ -62,6 +62,9 @@
     </eOperations>
     <eOperations name="getFeatureCount" eType="#//EInt"/>
     <eOperations name="getEStructuralFeature" eType="#//EStructuralFeature">
+      <eAnnotations source="http://net.masagroup/soft/2020/GenTS">
+        <details key="nullable" value="true"/>
+      </eAnnotations>
       <eParameters name="featureID" eType="#//EInt"/>
     </eOperations>
     <eOperations name="getEStructuralFeature" eType="#//EStructuralFeature">
@@ -69,6 +72,7 @@
         <details key="operationName" value="GetEStructuralFeatureFromName"/>
       </eAnnotations>
       <eAnnotations source="http://net.masagroup/soft/2020/GenTS">
+        <details key="nullable" value="true"/>
         <details key="operationName" value="getEStructuralFeatureFromName"/>
       </eAnnotations>
       <eParameters name="featureName" eType="#//EString"/>
@@ -78,12 +82,18 @@
     </eOperations>
     <eOperations name="getOperationCount" eType="#//EInt"/>
     <eOperations name="getEOperation" eType="#//EOperation">
+      <eAnnotations source="http://net.masagroup/soft/2020/GenTS">
+        <details key="nullable" value="true"/>
+      </eAnnotations>
       <eParameters name="operationID" eType="#//EInt"/>
     </eOperations>
     <eOperations name="getOperationID" eType="#//EInt">
       <eParameters name="operation" eType="#//EOperation"/>
     </eOperations>
     <eOperations name="getOverride" eType="#//EOperation">
+      <eAnnotations source="http://net.masagroup/soft/2020/GenTS">
+        <details key="nullable" value="true"/>
+      </eAnnotations>
       <eParameters name="operation" eType="#//EOperation"/>
     </eOperations>
     <eOperations name="getFeatureType" eType="#//EClassifier">
@@ -330,6 +340,7 @@
         <details key="operationName" value="GetEEnumLiteralByName"/>
       </eAnnotations>
       <eAnnotations source="http://net.masagroup/soft/2020/GenTS">
+        <details key="nullable" value="true"/>
         <details key="operationName" value="getEEnumLiteralByName"/>
       </eAnnotations>
       <eParameters name="name" eType="#//EString"/>
@@ -339,11 +350,15 @@
         <details key="operationName" value="GetEEnumLiteralByValue"/>
       </eAnnotations>
       <eAnnotations source="http://net.masagroup/soft/2020/GenTS">
+        <details key="nullable" value="true"/>
         <details key="operationName" value="getEEnumLiteralByValue"/>
       </eAnnotations>
       <eParameters name="value" eType="#//EInt"/>
     </eOperations>
     <eOperations name="getEEnumLiteralByLiteral" eType="#//EEnumLiteral">
+      <eAnnotations source="http://net.masagroup/soft/2020/GenTS">
+        <details key="nullable" value="true"/>
+      </eAnnotations>
       <eParameters name="literal" eType="#//EString"/>
     </eOperations>
     <eStructuralFeatures xsi:type="ecore:EReference" name="eLiterals" upperBound="-1"
@@ -408,6 +423,9 @@
       <details key="extension" value="true"/>
     </eAnnotations>
     <eOperations name="getEAnnotation" eType="#//EAnnotation">
+      <eAnnotations source="http://net.masagroup/soft/2020/GenTS">
+        <details key="nullable" value="true"/>
+      </eAnnotations>
       <eParameters name="source" eType="#//EString"/>
     </eOperations>
     <eStructuralFeatures xsi:type="ecore:EReference" name="eAnnotations" upperBound="-1"
@@ -459,6 +477,7 @@
         <details key="default" value="false"/>
       </eAnnotations>
       <eAnnotations source="http://net.masagroup/soft/2020/GenTS">
+        <details key="nullable" value="true"/>
         <details key="default" value="false"/>
       </eAnnotations>
     </eOperations>
@@ -471,6 +490,7 @@
         <details key="default" value="false"/>
       </eAnnotations>
       <eAnnotations source="http://net.masagroup/soft/2020/GenTS">
+        <details key="nullable" value="true"/>
         <details key="default" value="false"/>
       </eAnnotations>
     </eOperations>
@@ -483,6 +503,7 @@
         <details key="default" value="false"/>
       </eAnnotations>
       <eAnnotations source="http://net.masagroup/soft/2020/GenTS">
+        <details key="nullable" value="true"/>
         <details key="default" value="false"/>
       </eAnnotations>
     </eOperations>
@@ -495,6 +516,7 @@
         <details key="default" value="false"/>
       </eAnnotations>
       <eAnnotations source="http://net.masagroup/soft/2020/GenTS">
+        <details key="nullable" value="true"/>
         <details key="default" value="false"/>
       </eAnnotations>
     </eOperations>
@@ -679,6 +701,9 @@
       <details key="extension" value="true"/>
     </eAnnotations>
     <eOperations name="getEClassifier" eType="#//EClassifier">
+      <eAnnotations source="http://net.masagroup/soft/2020/GenTS">
+        <details key="nullable" value="true"/>
+      </eAnnotations>
       <eParameters name="name" eType="#//EString"/>
     </eOperations>
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="nsURI" eType="#//EString"/>
